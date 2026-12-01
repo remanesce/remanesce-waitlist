@@ -169,7 +169,7 @@ select {
   background: linear-gradient(-90deg,rgba(244, 232, 221, 1) 0%, rgba(244, 232, 221, 0.01) 100%);
 }
 
-.headlines__track {
+.headlines-track {
   display: flex;
 }
 
@@ -197,16 +197,16 @@ select {
   gap: 1rem;
 }
 
-.social__label {
+.social-label {
   font-size: 1.0625rem;
 }
 
-.social__list {
+.social-list {
   display: flex;
   gap: 1rem;
 }
 
-.social__link {
+.social-link {
   display: grid;
   place-items: center;
   width: 30px;
@@ -218,12 +218,12 @@ select {
   transition: all 0.2s ease;
 }
 
-.social__link svg {
+.social-link svg {
   width: 15px;
   height: 15px;
 }
 
-.social__link:hover {
+.social-link:hover {
   transform: scale(1.1);
 }
 
@@ -258,13 +258,13 @@ select {
   justify-content: center;
 }
 
-.hero__media {
+.hero-media {
   position: relative;
   width: min(560px, 92vw);
   container-type: inline-size;
 }
 
-.hero__image {
+.hero-image {
   width: 100%;
   height: auto;
   border-radius: var(--radius-card);
@@ -307,7 +307,7 @@ select {
   font-size: clamp(1.5rem, 2.5vw, 2rem);
 }
 
-.intro__text {
+.intro-text {
   max-width: 30.6rem;
   margin: 0.9rem auto 0;
   font-size: clamp(1.05rem, 1.65vw, 1.3125rem);
@@ -328,7 +328,7 @@ select {
   text-align: center;
 }
 
-.feature__image {
+.feature-image {
   width: 100%;
   height: auto;
   aspect-ratio: 1 / 1;
@@ -336,11 +336,11 @@ select {
   border-radius: var(--radius-card);
 }
 
-.feature__title {
+.feature-title {
   margin: 0.9rem auto 0;
 }
 
-.feature__text {
+.feature-text {
   max-width: 18rem;
   margin: 0.85rem auto 0;
   font-size: 1.05rem;
@@ -355,11 +355,11 @@ select {
   text-align: center;
 }
 
-.waitlist__title {
+.waitlist-title {
   text-transform: uppercase;
 }
 
-.waitlist__note {
+.waitlist-note {
   max-width: 21rem;
   margin: 2rem auto 0;
   font-size: 1.125rem;
@@ -384,7 +384,7 @@ select {
   }
 
   .section-title,
-  .brand__name {
+  .brand-name {
     transform: none;
   }
 
@@ -408,16 +408,16 @@ select {
     gap: 1rem;
   }
 
-  .social__label {
+  .social-label {
     display: none;
   }
 
-  .brand__mark {
+  .brand-mark {
     width: 40px;
     height: 40px;
   }
 
-  .brand__name {
+  .brand-name {
     font-size: 2.4rem;
   }
 
@@ -430,7 +430,7 @@ select {
     grid-template-columns: 1fr;
   }
 
-  .feature__text {
+  .feature-text {
     max-width: 22rem;
   }
 

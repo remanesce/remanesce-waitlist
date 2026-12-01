@@ -1,4 +1,4 @@
-const headlinesTrack = document.querySelector(".headlines__track");
+const headlinesTrack = document.querySelector(".headlines-track");
 const originalHeadlines = Array.from(document.querySelectorAll(".headline"));
 
 originalHeadlines.forEach((h, i) => {
