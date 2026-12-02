@@ -18,3 +18,17 @@ originalHeadlines.forEach((h, i) => {
 const clonedHeadlines = originalHeadlines.map(h => h.cloneNode(true));
 
 headlinesTrack.append(...clonedHeadlines)
+
+const shareButton = document.querySelector("#share");
+const shareButtonPopup = shareButton.querySelector(".popup");
+
+shareButton.onclick = e => {
+  const url = shareButton.getAttribute("data-url");
+
+  navigator.clipboard.writeText(url)
+    .then(() => {
+      shareButtonPopup.setAttribute("data-visible", "true");
+      setTimeout(() => shareButtonPopup.setAttribute("data-visible", "false"), 1000);
+    })
+    .catch(err => console.error("Failed to copy!", err));
+}
