@@ -23,6 +23,7 @@ The following assets were adapted from [Magnific](https://www.magnific.com).
 
 - [/assets/scrapbook.webp](https://github.com/remanesce/remanesce-waitlist/blob/main/assets/scrapbook.webp)
 - [/assets/preview.jpg](https://github.com/remanesce/remanesce-waitlist/blob/main/assets/preview.jpg)
+- [/assets/paper-plane.png](https://github.com/remanesce/remanesce-waitlist/blob/main/assets/paper-plane.png)
 
 ### Pexels
 
