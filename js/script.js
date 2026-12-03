@@ -32,3 +32,27 @@ shareButton.onclick = e => {
     })
     .catch(err => console.error("Failed to copy!", err));
 }
+
+const localeButton = document.querySelector(".locale-button");
+const localeNav = document.querySelector(".locale-nav");
+const localeLinks = document.querySelectorAll("[data-locale]");
+
+document.addEventListener("click", e => {
+  if (!localeNav.contains(e.target) && !localeButton.contains(e.target)) {
+    localeNav.setAttribute("data-visible", "false");
+  }
+})
+
+localeButton.addEventListener("click", e => {
+  const visible = localeNav.getAttribute("data-visible") === "true";
+
+  localeNav.setAttribute("data-visible", (!visible).toString());
+});
+
+localeLinks.forEach(l => {
+  l.onclick = e => {
+    const locale = l.getAttribute("data-locale");
+    
+    document.cookie = `locale=${locale}; Path=/; Max-Age=31536000; SameSite=Lax${location.protocol === "https:" ? "; Secure" : ""}`;
+  }
+});

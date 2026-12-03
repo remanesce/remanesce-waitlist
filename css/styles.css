@@ -142,6 +142,21 @@ select {
   text-decoration: underline;
 }
 
+.button-ghost {
+  background-color: #28213D00;
+  color: inherit;
+  transition: all 0.2s ease;
+}
+
+.button-ghost:hover {
+  background-color: var(--color-navy);
+  color: var(--color-cream);
+}
+
+.button-round {
+  padding: .3rem;
+}
+
 .popup {
   max-height: 0;
   overflow: hidden;
@@ -149,10 +164,11 @@ select {
   color: var(--color-cream);
   border-radius: var(--radius-pill);
   transition: all 0.2s ease;
+  z-index: 1;
 }
 
 .popup[data-visible="true"] {
-  max-height: 4rem;
+  max-height: 100vh;
   padding: 0.2rem .5rem;
 }
 
@@ -260,6 +276,43 @@ select {
 
 .social-link:hover {
   transform: scale(1.1);
+}
+
+.locale-container {
+  position: relative;
+  margin-left: 1rem;
+}
+
+.locale-nav {
+  position: absolute;
+  top: 120%;
+  right: 0;
+  width: max-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 1rem;
+  transition: all 0.2s ease;
+}
+
+.locale-nav a {
+  text-decoration: none;
+}
+
+.locale-nav a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+.locale-nav a:hover {
+  text-decoration: underline;
+}
+
+.locale-nav[data-visible="true"] {
+  padding-block: 1rem;
+}
+
+.locale-nav[data-visible="true"] a {
+  padding-inline: .5rem;
 }
 
 /* --- Buttons --- */
