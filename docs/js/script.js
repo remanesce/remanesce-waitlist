@@ -37,6 +37,26 @@ const localeButton = document.querySelector(".locale-button");
 const localeNav = document.querySelector(".locale-nav");
 const localeLinks = document.querySelectorAll("[data-locale]");
 
+// Keep the declared destination (e.g. "/pt/") so links can be re-synced safely
+const localeHrefs = new Map(
+  Array.from(localeLinks, l => [l, l.getAttribute("href")])
+);
+
+// Carry the current query string over to the locale links
+function syncLocaleLinks() {
+  const { search } = location;
+
+  localeHrefs.forEach((href, link) => {
+    const url = new URL(href, location.origin);
+
+    url.search = search;
+
+    link.href = url.href;
+  });
+}
+
+syncLocaleLinks();
+
 document.addEventListener("click", e => {
   if (!localeNav.contains(e.target) && !localeButton.contains(e.target)) {
     localeNav.setAttribute("data-visible", "false");
@@ -47,6 +67,10 @@ localeButton.addEventListener("click", e => {
   const visible = localeNav.getAttribute("data-visible") === "true";
 
   localeNav.setAttribute("data-visible", (!visible).toString());
+
+  if (!visible) {
+    syncLocaleLinks();
+  }
 });
 
 localeLinks.forEach(l => {
