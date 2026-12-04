@@ -6,6 +6,12 @@ The static landing page for **Remanesce**'s waitlist.
 
 This repository is provided without a license, meaning the default copyrights apply (essentially it is not meant for opensource work or redistributions / modifications).
 
+## Credits
+
+### LOGO
+
+The LOGO was created by [José David](https://www.instagram.com/d8v_dsgns/).
+
 ### Twemoji
 
 The following assets were used from [Twemoji](https://github.com/twitter/twemoji) through the [CC-BY 4.0 license](https://github.com/remanesce/remanesce-waitlist/blob/main/LICENSE-TWEMOJI).
