@@ -160,6 +160,7 @@ select {
 .popup {
   max-height: 0;
   overflow: hidden;
+  visibility: hidden;
   background-color: var(--color-navy);
   color: var(--color-cream);
   border-radius: var(--radius-pill);
@@ -168,6 +169,7 @@ select {
 }
 
 .popup[data-visible="true"] {
+  visibility: visible;
   max-height: 100vh;
   padding: 0.2rem .5rem;
 }
@@ -299,12 +301,12 @@ select {
   text-decoration: none;
 }
 
-.locale-nav a[aria-current="page"] {
+.locale-nav a[aria-current="page"], .locale-nav a:focus-visible, .locale-nav a:hover {
   text-decoration: underline;
 }
 
-.locale-nav a:hover {
-  text-decoration: underline;
+.locale-nav a {
+  outline-color: transparent;
 }
 
 .locale-nav[data-visible="true"] {

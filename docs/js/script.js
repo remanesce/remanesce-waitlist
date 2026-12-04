@@ -60,6 +60,7 @@ syncLocaleLinks();
 document.addEventListener("click", e => {
   if (!localeNav.contains(e.target) && !localeButton.contains(e.target)) {
     localeNav.setAttribute("data-visible", "false");
+    localeNav.inert = true;
   }
 })
 
@@ -67,6 +68,7 @@ localeButton.addEventListener("click", e => {
   const visible = localeNav.getAttribute("data-visible") === "true";
 
   localeNav.setAttribute("data-visible", (!visible).toString());
+  localeNav.inert = false;
 
   if (!visible) {
     syncLocaleLinks();
